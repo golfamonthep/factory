@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "project_id": "vijit-osot-factory",
+  "project_name": "โครงการโรงงาน บริษัท วิจิตรโอสถ จำกัด",
+  "generated_on": "2026-07-29",
+  "timezone": "Asia/Bangkok",
+  "mandatory_context": "AI_MEMORY/factory-project/CORE.md",
+  "update_policy": "explicit_user_approval_for_confirmed_facts",
+  "sources": [
+    {
+      "id": "S-OVERLAY",
+      "original_name": "floor-plan-overlay-review.pdf",
+      "original_path": "C:/Users/GOLF25/Documents/Codex/2026-07-25/new-chat/outputs/floor-plan-overlay-review.pdf",
+      "archived_path": "AI_MEMORY/factory-project/sources/floor-plan-overlay-review.pdf",
+      "media_type": "application/pdf",
+      "size_bytes": 1321240,
+      "page_count": 2,
+      "line_count": null,
+      "modified_at_local": "2026-07-25T21:32:44+07:00",
+      "sha256": "EA68431EAB40DC523B5E4D4F88DAF1968341C21B7E45C8429C6E5182ABA79DF1",
+      "availability": "archived",
+      "role": "derived_overlay_review",
+      "limitations": [
+        "ไม่ใช่ PDF แบบยื่นต้นฉบับ",
+        "ค่าตำแหน่งและขนาดที่อ่านจากภาพต้องตรวจด้วย CAD และหน้างาน",
+        "ห้ามใช้เป็นแบบโครงสร้างลงนาม"
+      ]
+    },
+    {
+      "id": "S-PLAN-SUMMARY",
+      "original_name": "สรุปแบบยื่น-โรงงานวิจิตรโอสถ.md",
+      "original_path": "C:/Users/GOLF25/Documents/Codex/2026-07-25/new-chat/outputs/สรุปแบบยื่น-โรงงานวิจิตรโอสถ.md",
+      "archived_path": "AI_MEMORY/factory-project/sources/submitted-plan-summary-th.md",
+      "media_type": "text/markdown",
+      "size_bytes": 21708,
+      "page_count": null,
+      "line_count": 248,
+      "modified_at_local": "2026-07-29T19:19:50+07:00",
+      "sha256": "B109AAA18E9647B5691914184AC9E884C56B65019465CB033755F91E991D25B3",
+      "availability": "archived",
+      "role": "submitted_plan_summary_and_owner_confirmations",
+      "limitations": [
+        "เป็นเอกสารสรุป ไม่ใช่ PDF แบบยื่นต้นฉบับ",
+        "ต้องแยกข้อความที่รายงานจากแบบออกจากคำยืนยันเจ้าของ",
+        "ลำดับและมิติช่วงย่อยต้องตรวจ PDF/CAD ก่อนใช้ก่อสร้าง"
+      ]
+    },
+    {
+      "id": "S-ISOWALL",
+      "original_name": "ISOWALL_PROJECT_SPEC_TH.md",
+      "original_path": "C:/Users/GOLF25/Downloads/ISOWALL_PROJECT_SPEC_TH.md",
+      "archived_path": "AI_MEMORY/factory-project/sources/isowall-project-spec-th.md",
+      "media_type": "text/markdown",
+      "size_bytes": 64358,
+      "page_count": null,
+      "line_count": 908,
+      "modified_at_local": "2026-07-29T19:31:06+07:00",
+      "sha256": "FF2A14DCA2328707FC7EA3940C3801AC43D7A05FC836CF8906234809D9FCDA4C",
+      "availability": "archived",
+      "role": "design_brief_and_preliminary_specification",
+      "limitations": [
+        "ไม่ใช่แบบวิศวกรรมลงนาม",
+        "สเปกผู้ขาย ราคา แรงลม จุดยึด และความยาวสั่งผลิตยังต้องยืนยัน",
+        "ไฟล์ภาพและใบเสนอราคาที่อ้างถึงไม่ได้ถูกรวมเป็นหลักฐานในชุดนี้"
+      ]
+    }
+  ],
+  "reported_but_not_received_primary_source": {
+    "id": "S-PLAN-ORIGINAL",
+    "name": "690707-แบบแปลนโรงงาน บจก.วิจิตรโอสถ.pdf",
+    "reported_sha256": "4428714392BA7B1B3548FCF359CC6FEAEBA7FAFA61C8AF734C4A5238BF2FAC20",
+    "reported_page_count": 1,
+    "availability": "not_received",
+    "role": "highest_authority_original_submitted_plan"
+  },
+  "referenced_but_not_ingested": [
+    "6558749A-2361-4972-A4E7-AE69AA0F6B40.jpeg",
+    "59097BED-68A4-4358-AFB6-AC56A437ED4D.jpeg",
+    "BF75B0F1-C5DD-4BAE-B28C-B4075D8F1B49.jpeg",
+    "B855045D-4385-431B-BCA5-C2EE2D65037C.jpeg",
+    "B1E97DFD-B57B-4AC0-8600-4D9A71DE55EA.jpeg",
+    "IMG_CA550A60-8B01-4EFC-BBCD-C12B8389503E.jpeg",
+    "E3E347D4-21CE-4106-B3FD-7CD368649220.jpeg",
+    "602A84C6-E7FA-4F1C-BDBD-09EB01742110.jpeg",
+    "70FAFFC9-E9B8-41D0-91B5-6F37FFD3C90A.jpeg",
+    "2A1D0EED-395A-4FB3-85D1-AF693C5472C1.jpeg",
+    "F62A086F-A3B0-4863-A7F5-CFDB884E5F38.jpeg",
+    "C3FF5982-1F8E-4733-A462-82C1C157809E.jpeg",
+    "915829AD-9849-4BB6-B848-5C01C7326A45.jpeg",
+    "84486AD0-64B3-4264-95B7-B9EB48147D34.jpeg",
+    "5BDCA99A-E05B-49F1-8A9E-6C95F5AEE2C3.jpeg",
+    "39A0498F-3856-4D56-A5C9-8DC6A61D1BB1.jpeg",
+    "C23D6821-A06F-4CD0-BE91-7E1536587D17.png",
+    "06BB3C5B-37FD-4666-80F3-93D5F09E88B9.jpeg",
+    "80EA48CD-487D-4E08-9C54-AC3FF98ABDFE.png",
+    "7A3C0C09-5602-4CE5-9239-F6E838FBBCD2.jpeg",
+    "34AA0A3E-EE2A-4FC7-B8ED-13C0D262B04D.jpeg"
+  ],
+  "verification": {
+    "checksums_match_originals": true,
+    "pdf_rendered_pages": 2,
+    "pdf_visual_review_completed": true,
+    "calculation_audit_completed": true,
+    "fact_id_uniqueness_checked": true,
+    "internal_paths_checked": true
+  }
+}
